@@ -1,300 +1,291 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Síndrome de TORCH | Feria de Embriología</title>
-  <meta name="description" content="Presentación en video y referencias bibliográficas de la feria de Embriología sobre el síndrome de TORCH.">
-  <meta name="theme-color" content="#33173f">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2333173f'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23e9a3c0' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23c9b8ea'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Síndrome de TORCH · Feria de Embriología UPDS</title>
+<meta name="description" content="Síndrome de TORCH: infecciones que pueden cruzar la placenta. Trabajo de la Feria de Embriología, UPDS – Facultad de Ciencias de la Salud Humana.">
+<meta name="theme-color" content="#e0468b">
+<meta property="og:title" content="Síndrome de TORCH · Feria de Embriología UPDS">
+<meta property="og:description" content="Infecciones que pueden cruzar la placenta: qué son, cuándo dañan y cómo prevenirlas.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤰</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fce6f0;--card:#fff5fa;--pink:#e0468b;--hot:#f0508f;--lila:#e2d1f5;--purple:#6a3ab0;--mid:#9a62c9;--coral:#ff5a5f;--ink:#3b2457;--soft:#6d5a85;
+--r:22px;--pad:clamp(16px,4vw,32px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:clamp(1rem,.95rem + .3vw,1.125rem);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,h3,.f{font-family:Fredoka,"Trebuchet MS",system-ui,sans-serif;line-height:1.15}
+a{color:var(--purple)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(28px,6vw,56px) 0}
+h2{font-size:clamp(1.7rem,5.5vw,2.5rem);color:var(--purple);margin-bottom:12px}
+.lead{max-width:62ch;color:var(--soft);margin-bottom:20px}
+.pill{display:inline-block;background:var(--pink);color:#fff;border-radius:16px;padding:8px 18px;font-family:Fredoka,sans-serif;font-weight:600}
+.card{background:var(--card);border-radius:var(--r);padding:var(--pad);box-shadow:0 6px 20px rgba(150,80,160,.12)}
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.g4{grid-template-columns:repeat(4,1fr)}}
 
-  <style>
-    :root {
-      --plum: #33173f;
-      --plum-soft: #4b2a5c;
-      --lila: #c9b8ea;
-      --lila-deep: #6f4fae;
-      --rosa: #e9a3c0;
-      --rosa-deep: #a9446f;
-      --bg: #fcf8fc;
-      --card: #ffffff;
-      --text: #2b1936;
-      --muted: #6d5b78;
-      --line: #eadff0;
-      --radius: 14px;
-      --font-sans: "DM Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
-      --font-serif: Fraunces, Georgia, "Times New Roman", serif;
-    }
+/* hero */
+header{padding:clamp(24px,6vw,48px) 0 8px;text-align:center}
+.brand{font-family:Fredoka,sans-serif;font-weight:700;font-size:2rem;color:var(--purple);letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-size:.75rem;font-weight:600;letter-spacing:0;margin-top:4px}
+.title{margin:18px auto 0;max-width:640px;background:var(--pink);color:#fff;border-radius:var(--r);padding:12px 20px;font-size:clamp(1.5rem,6vw,2.4rem);font-weight:700}
+.torch{font-size:clamp(4.2rem,24vw,10rem);font-weight:700;letter-spacing:.02em;margin:6px 0 4px;line-height:1}
+.torch span:nth-child(1),.torch span:nth-child(4){color:var(--hot)}
+.torch span:nth-child(2),.torch span:nth-child(5){color:var(--purple)}
+.torch span:nth-child(3){color:var(--mid)}
+.sub{display:inline-block;background:var(--lila);color:var(--purple);border-radius:var(--r);padding:10px 22px;font-family:Fredoka,sans-serif;font-weight:600;font-size:clamp(1.05rem,3.6vw,1.5rem)}
+.fair{margin-top:18px;color:var(--soft);font-weight:600}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px var(--pad);scrollbar-width:none;justify-content:flex-start}
+nav::-webkit-scrollbar{display:none}
+@media(min-width:900px){nav{justify-content:center}}
+nav a{flex:none;text-decoration:none;background:var(--lila);color:var(--purple);font-weight:700;border-radius:999px;padding:10px 16px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:var(--purple);color:#fff}
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* videos */
+.vid h3{font-size:1.25rem;color:var(--purple);margin:14px 0 6px}
+.vid p{color:var(--soft);font-size:.98rem}
+.frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2a1840}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tag{display:inline-block;background:var(--pink);color:#fff;border-radius:10px;padding:2px 10px;font-weight:700;font-size:.85rem;margin-top:12px}
 
-    body {
-      margin: 0;
-      font-family: var(--font-sans);
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
+/* TORCH letters */
+.letter{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:var(--r);padding:12px;box-shadow:0 4px 14px rgba(150,80,160,.1)}
+.letter b{flex:none;width:58px;height:58px;display:grid;place-items:center;border-radius:16px;background:var(--lila);color:var(--purple);font:700 2rem Fredoka,sans-serif}
+.letter:nth-child(odd) b{background:var(--hot);color:#fff}
+.letter small{display:block;color:var(--soft);font-size:.88rem;line-height:1.35}
+.letter strong{font-family:Fredoka,sans-serif;color:var(--purple);font-size:1.1rem}
+.emo{margin-left:auto;font-size:1.8rem}
 
-    .layout { display: grid; grid-template-columns: minmax(320px, 36%) 1fr; min-height: 100vh; }
+/* placenta + timeline */
+.band{background:var(--pink);color:#fff;border-radius:var(--r);padding:var(--pad)}
+.band h2{color:#fff}
+.band p{max-width:60ch}
+.period{background:var(--card);color:var(--ink);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:6px}
+.period .n{font:700 clamp(2.4rem,9vw,3.4rem) Fredoka,sans-serif;color:var(--purple);line-height:1}
+.period ul{padding-left:20px}
+.period li::marker{color:var(--hot)}
 
-    /* ---------- Columna lateral ---------- */
-    .rail {
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      height: 100dvh;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2rem;
-      padding: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 3.5vw, 3rem);
-      color: #fbf4fb;
-      background:
-        radial-gradient(circle at 100% 0%, rgba(233, 163, 192, 0.28), transparent 22rem),
-        radial-gradient(circle at 0% 100%, rgba(201, 184, 234, 0.2), transparent 20rem),
-        var(--plum);
-    }
+/* agentes */
+details{background:var(--card);border-radius:var(--r);box-shadow:0 4px 14px rgba(150,80,160,.1);overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:16px 18px;min-height:56px;display:flex;align-items:center;gap:12px;font:600 1.2rem Fredoka,sans-serif;color:var(--purple)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--lila);font-size:1.4rem}
+details[open] summary::after{content:"–";background:var(--hot);color:#fff}
+details .body{padding:0 18px 18px;font-size:.98rem}
+.body dt{font-weight:700;color:var(--hot);margin-top:8px}
+.body dd{margin:0}
+.ico{font-size:1.7rem}
 
-    .rail h1 {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-weight: 600;
-      font-size: clamp(2.2rem, 4.6vw, 3.4rem);
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-    }
+/* chips + prevención */
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.chips li{background:var(--card);border-radius:14px;padding:10px 14px;font-weight:700;color:var(--hot);box-shadow:0 3px 10px rgba(150,80,160,.1)}
+.chips li.alert{background:var(--coral);color:#fff}
+.prev{list-style:none;padding:0;display:grid;gap:10px}
+.prev li{display:flex;gap:12px;align-items:center;border-bottom:1.5px solid var(--lila);padding-bottom:10px;font-weight:600;color:var(--purple)}
+.prev li span{font-size:1.5rem;width:36px;text-align:center}
+.cta{background:var(--coral);color:#fff;border-radius:var(--r);padding:20px var(--pad);font:600 clamp(1.25rem,4.5vw,1.9rem) Fredoka,sans-serif;text-align:center;margin-top:20px}
 
-    .rail .subtitle {
-      margin: 1rem 0 0;
-      padding-top: 1rem;
-      border-top: 3px solid var(--rosa);
-      width: 3.5rem;
-      font-size: 0;
-    }
-
-    .rail .feria {
-      margin: 0.9rem 0 0;
-      font-size: 1.05rem;
-      color: var(--lila);
-    }
-
-    .torch {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      gap: 0.15rem;
-    }
-
-    .torch li {
-      display: flex;
-      align-items: baseline;
-      gap: 1rem;
-      padding: 0.45rem 0;
-      border-bottom: 1px solid rgba(201, 184, 234, 0.22);
-      font-size: 1rem;
-    }
-
-    .torch li:last-child { border-bottom: 0; }
-
-    .torch b {
-      flex: 0 0 2.2rem;
-      font-family: var(--font-serif);
-      font-size: 1.9rem;
-      font-weight: 700;
-      line-height: 1;
-      color: var(--rosa);
-    }
-
-    /* ---------- Contenido ---------- */
-    .main { padding: clamp(1.5rem, 5vw, 4rem) clamp(1.25rem, 5vw, 4rem); }
-    .main-inner { max-width: 820px; margin-inline: auto; }
-
-    .block + .block { margin-top: clamp(2.5rem, 6vw, 4rem); }
-
-    .block-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem 1.5rem;
-      margin-bottom: 1.25rem;
-    }
-
-    h2 {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-weight: 600;
-      font-size: clamp(1.4rem, 3.2vw, 1.85rem);
-      line-height: 1.2;
-      color: var(--plum);
-    }
-
-    .video-frame {
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: #1c0d24;
-      aspect-ratio: 16 / 9;
-      box-shadow: 0 18px 40px rgba(51, 23, 63, 0.18);
-    }
-    .video-frame video { display: block; width: 100%; height: 100%; object-fit: contain; }
-
-    .download {
-      flex: 0 0 auto;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 0.6rem 1.2rem;
-      border-radius: 999px;
-      background: var(--plum);
-      color: #fff;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .download:hover { background: var(--plum-soft); }
-
-    a:focus-visible, video:focus-visible, .download:focus-visible {
-      outline: 3px solid var(--lila-deep);
-      outline-offset: 3px;
-    }
-
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-    }
-
-    .reference-list {
-      list-style: none;
-      counter-reset: ref;
-      margin: 0;
-      padding: 0;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      font-size: clamp(0.98rem, 2.2vw, 1.04rem);
-      line-height: 1.7;
-    }
-
-    .reference-list li {
-      counter-increment: ref;
-      position: relative;
-      padding: 1.1rem 1.25rem 1.1rem 3.6rem;
-      border-bottom: 1px solid var(--line);
-    }
-    .reference-list li:last-child { border-bottom: 0; }
-
-    .reference-list li::before {
-      content: counter(ref);
-      position: absolute;
-      left: 1.1rem;
-      top: 1.1rem;
-      display: grid;
-      place-items: center;
-      width: 1.7rem;
-      height: 1.7rem;
-      border-radius: 50%;
-      background: #f3ebfa;
-      color: var(--lila-deep);
-      font-size: 0.8rem;
-      font-weight: 600;
-      line-height: 1;
-    }
-
-    .reference-list p { margin: 0; overflow-wrap: anywhere; }
-
-    .reference-list a {
-      color: var(--rosa-deep);
-      text-decoration-color: rgba(169, 68, 111, 0.4);
-      text-underline-offset: 3px;
-    }
-    .reference-list a:hover { text-decoration-color: currentColor; }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 900px) {
-      .layout { grid-template-columns: 1fr; }
-      .rail {
-        position: static;
-        height: auto;
-        overflow: visible;
-        padding-top: calc(2rem + env(safe-area-inset-top, 0px));
-      }
-      .torch { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
-      .torch li:nth-last-child(2) { border-bottom: 0; }
-      .main { padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px)); }
-    }
-
-    @media (max-width: 520px) {
-      .torch { grid-template-columns: 1fr; }
-      .torch li:nth-last-child(2) { border-bottom: 1px solid rgba(201, 184, 234, 0.22); }
-      .block-head { flex-direction: column; align-items: stretch; }
-      .download { width: 100%; }
-      .reference-list li { padding: 1rem 1rem 1rem 3.2rem; }
-      .reference-list li::before { left: 0.9rem; top: 1rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-    @media print { .rail { position: static; height: auto; color: #000; background: none; } .download, .video-frame { display: none; } }
-  </style>
+/* equipo + refs */
+.team{list-style:none;padding:0;display:grid;gap:10px}
+@media(min-width:640px){.team{grid-template-columns:1fr 1fr}}
+.team li{background:var(--card);border-radius:16px;padding:12px 16px;font-weight:700;color:var(--ink)}
+.tutor{margin-top:16px;background:var(--purple);color:#fff;border-radius:var(--r);padding:16px 20px}
+.tutor span{display:block;font-size:.9rem;opacity:.85}
+.tutor strong{font:600 1.3rem Fredoka,sans-serif}
+.refs{padding-left:1.5em;display:grid;gap:10px;font-size:.95rem;overflow-wrap:anywhere}
+footer{background:var(--lila);margin-top:20px;padding:28px 0 36px;text-align:center;color:var(--purple);font-weight:700}
+footer small{display:block;font-weight:400;color:var(--soft);margin-top:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-  <div class="layout">
-    <header class="rail">
-      <div>
-        <h1>Síndrome de TORCH</h1>
-        <p class="subtitle" aria-hidden="true"></p>
-        <p class="feria">Feria de Embriología</p>
-        <!--
-          Para agregar autores y docente tutor, copie este bloque debajo de .feria:
-          <p class="feria">Autores: Nombre Apellido, Nombre Apellido<br>Docente tutor: Nombre Apellido</p>
-        -->
-      </div>
 
-      <ul class="torch" aria-label="Agentes que componen la sigla TORCH">
-        <li><b>T</b> Toxoplasmosis</li>
-        <li><b>O</b> Otros agentes</li>
-        <li><b>R</b> Rubéola</li>
-        <li><b>C</b> Citomegalovirus</li>
-        <li><b>H</b> Herpes simple</li>
-      </ul>
-    </header>
-
-    <main class="main">
-      <div class="main-inner">
-        <section class="block" aria-labelledby="video-title">
-          <div class="block-head"><h2 id="video-title">Video de presentación</h2></div>
-          <div class="video-frame">
-            <video controls playsinline preload="metadata" aria-label="Video de presentación de la feria de Embriología">
-              <!-- Reemplace "video.mp4" por el nombre de su archivo -->
-              <source src="video.mp4" type="video/mp4">
-              Su navegador no admite video HTML5.
-            </video>
-          </div>
-        </section>
-
-        <section class="block" aria-labelledby="references-title">
-          <div class="block-head">
-            <h2 id="references-title">Referencias bibliográficas</h2>
-            <a class="download" href="referencias.txt" download aria-label="Descargar archivo de referencias en formato TXT">Descargar .txt</a>
-          </div>
-
-          <!-- Reemplace estos ejemplos por sus referencias -->
-          <ol class="reference-list">
-            <li><p>Apellido AB, Apellido CD. Título del artículo. Nombre de la revista. Año;volumen(número):páginas. doi: <a href="#" target="_blank" rel="noopener noreferrer">10.xxxx/xxxxx</a>.</p></li>
-            <li><p>Apellido AB. Título del libro. Edición. Ciudad: Editorial; año.</p></li>
-            <li><p>Apellido AB, Apellido CD. Título del documento [Internet]. Institución; año. <a href="#" target="_blank" rel="noopener noreferrer">Disponible en</a>.</p></li>
-          </ol>
-        </section>
-      </div>
-    </main>
+<header>
+  <div class="wrap">
+    <div class="brand">UPDS<small>Facultad de Ciencias de la Salud Humana</small></div>
+    <h1>
+      <span class="title">Síndrome de</span>
+      <div class="torch" aria-label="TORCH"><span>T</span><span>O</span><span>R</span><span>C</span><span>H</span></div>
+    </h1>
+    <p class="sub">Infecciones que pueden cruzar la placenta</p>
+    <p class="fair">Feria de Embriología · Conocimiento para una vida más sana</p>
   </div>
+</header>
+
+<nav aria-label="Secciones">
+  <a href="#videos">Videos</a><a href="#que-es">¿Qué es TORCH?</a><a href="#momento">El momento importa</a><a href="#agentes">Los agentes</a><a href="#prevencion">Prevención</a><a href="#equipo">Equipo</a><a href="#referencias">Referencias</a>
+</nav>
+
+<main>
+<section id="videos">
+  <div class="wrap">
+    <h2>Mira los videos</h2>
+    <div class="grid g2">
+      <article class="card vid">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/SvxS0K6YH20" title="Video sobre el síndrome de TORCH (español)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <span class="tag">Español</span>
+        <h3>Síndrome de TORCH en pocos minutos</h3>
+        <p>Video explicativo de nuestro equipo: qué infecciones forman el síndrome de TORCH, cómo llegan al bebé a través de la placenta y qué podemos hacer para prevenirlas.</p>
+        <p><a href="https://www.youtube.com/watch?v=SvxS0K6YH20">Abrir en YouTube</a></p>
+      </article>
+      <article class="card vid">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/tl9d2o7acFU" title="Vídeo sobre a síndrome de TORCH (português)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <span class="tag">Português</span>
+        <h3>Síndrome de TORCH: versão em português</h3>
+        <p>Vídeo da nossa equipe com a explicação do trabalho em português: o que é a síndrome de TORCH, por que o momento da infecção na gravidez importa e como se prevenir.</p>
+        <p><a href="https://www.youtube.com/watch?v=tl9d2o7acFU">Abrir no YouTube</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="que-es">
+  <div class="wrap">
+    <h2>¿Qué es TORCH?</h2>
+    <p class="lead">Es una sigla que nombra a los agentes que atraviesan la barrera materno-fetal y producen enfermedad congénita. Cuando el agente pasa de la madre al hijo se habla de <strong>transmisión vertical</strong>.</p>
+    <div class="grid g3">
+      <div class="letter"><b>T</b><div><strong>Toxoplasmosis</strong><small>Toxoplasma gondii</small></div><span class="emo" aria-hidden="true">🐱</span></div>
+      <div class="letter"><b>O</b><div><strong>Otras</strong><small>sífilis, Zika, VIH, varicela, parvovirus B19</small></div><span class="emo" aria-hidden="true">🦟</span></div>
+      <div class="letter"><b>R</b><div><strong>Rubéola</strong><small>virus de la rubéola</small></div><span class="emo" aria-hidden="true">🦠</span></div>
+      <div class="letter"><b>C</b><div><strong>Citomegalovirus</strong><small>CMV</small></div><span class="emo" aria-hidden="true">🦠</span></div>
+      <div class="letter"><b>H</b><div><strong>Herpes simple</strong><small>virus del herpes simple</small></div><span class="emo" aria-hidden="true">🦠</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="momento">
+  <div class="wrap">
+    <div class="band">
+      <h2 style="margin-bottom:8px">La placenta es la barrera entre madre y bebé</h2>
+      <p>El sincitiotrofoblasto es su capa externa, la que está en contacto con la sangre materna. El daño depende del agente y del momento del embarazo: por lo general, <strong>cuanto más temprana la infección, más grave</strong>.</p>
+      <div class="grid g2" style="margin-top:20px">
+        <div class="period"><span class="pill" style="align-self:flex-start">Período embrionario</span><span class="n">Semanas 3 a 8</span>
+          <ul><li>Se forman los órganos.</li><li>Existe mayor riesgo de malformaciones.</li></ul></div>
+        <div class="period"><span class="pill" style="align-self:flex-start">Período fetal</span><span class="n">Desde la semana 9</span>
+          <ul><li>Pueden dañarse órganos ya formados.</li><li>Puede restringirse el crecimiento.</li></ul></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3 style="color:var(--purple);font-size:1.3rem;margin-bottom:6px">Muchas infecciones no dan síntomas</h3>
+      <p>Las secuelas pueden aparecer meses o años después, como pérdida de audición o visión y retraso del desarrollo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="agentes">
+  <div class="wrap">
+    <h2>Los cuatro agentes principales</h2>
+    <p class="lead">Toca cada tarjeta para ver cómo se transmite, qué puede causar y cómo se diagnostica.</p>
+    <div class="grid g2">
+      <details><summary><span class="ico" aria-hidden="true">🐱</span>Toxoplasmosis</summary><div class="body"><dl>
+        <dt>Transmisión</dt><dd>Atraviesa la placenta durante la infección primaria de la madre.</dd>
+        <dt>Riesgo según el momento</dt><dd>La probabilidad de transmisión aumenta con las semanas, pero la gravedad es mayor si la infección es temprana.</dd>
+        <dt>En el bebé</dt><dd>Coriorretinitis, calcificaciones cerebrales, hidrocefalia y alteración neurocognitiva. Cerca del 85 % de los recién nacidos infectados no tiene síntomas al nacer, pero puede desarrollar lesiones oculares más tarde.</dd>
+        <dt>Diagnóstico y tratamiento</dt><dd>Serología, avidez de IgG y PCR en líquido amniótico. Espiramicina o pirimetamina con sulfonamida.</dd></dl></div></details>
+      <details><summary><span class="ico" aria-hidden="true">🦠</span>Rubéola</summary><div class="body"><dl>
+        <dt>Transmisión</dt><dd>Transplacentaria.</dd>
+        <dt>Riesgo según el momento</dt><dd>Mayor riesgo en las primeras 12 semanas; es el agente con mayor efecto teratogénico en el primer trimestre.</dd>
+        <dt>En el bebé</dt><dd>Síndrome de rubéola congénita: catarata, sordera y cardiopatía.</dd>
+        <dt>Prevención</dt><dd>No hay antiviral específico. La vacunación antes del embarazo es la única prevención eficaz.</dd></dl></div></details>
+      <details><summary><span class="ico" aria-hidden="true">🦠</span>Citomegalovirus (CMV)</summary><div class="body"><dl>
+        <dt>Transmisión</dt><dd>Transplacentaria; también por reinfección o reactivación.</dd>
+        <dt>Riesgo según el momento</dt><dd>Más grave en el primer trimestre y al inicio del segundo.</dd>
+        <dt>En el bebé</dt><dd>Es la infección congénita más frecuente y la principal causa no genética de pérdida auditiva neurosensorial. Puede causar microcefalia, retinitis y hepatoesplenomegalia. Tener inmunidad previa no elimina el riesgo.</dd>
+        <dt>Diagnóstico y tratamiento</dt><dd>PCR en líquido amniótico y en saliva u orina del recién nacido. Valganciclovir en recién nacidos sintomáticos.</dd></dl></div></details>
+      <details><summary><span class="ico" aria-hidden="true">🦠</span>Herpes simple</summary><div class="body"><dl>
+        <dt>Transmisión</dt><dd>Sobre todo durante el parto (85 %); la transmisión dentro del útero es rara.</dd>
+        <dt>Riesgo según el momento</dt><dd>Mayor riesgo si la madre tiene primoinfección cerca del parto.</dd>
+        <dt>En el bebé</dt><dd>Enfermedad neonatal de piel, ojos y boca; del sistema nervioso central; o diseminada.</dd>
+        <dt>Diagnóstico y tratamiento</dt><dd>Cultivo o PCR de lesiones, sangre y líquido cefalorraquídeo. Aciclovir; cesárea si hay lesiones activas en el parto.</dd></dl></div></details>
+    </div>
+
+    <h3 style="color:var(--purple);font-size:1.4rem;margin:32px 0 12px">Posibles consecuencias en el recién nacido</h3>
+    <ul class="chips">
+      <li>microcefalia</li><li>cataratas</li><li>pérdida de audición</li><li>cardiopatías congénitas</li><li>hepatoesplenomegalia</li><li>ictericia</li><li>erupción cutánea</li><li>convulsiones</li><li>retraso del crecimiento</li><li class="alert">en casos graves, aborto o muerte fetal</li>
+    </ul>
+
+    <div class="card" style="margin-top:24px">
+      <h3 style="color:var(--purple);font-size:1.3rem;margin-bottom:6px">¿Y el panel TORCH de rutina?</h3>
+      <p>Una revisión sistemática de 8 estudios, con 2538 embarazos con alteraciones ecográficas, encontró 26 casos confirmados de citomegalovirus congénito y ninguno de toxoplasmosis, rubéola o herpes. Sus autores concluyen que el panel automático tiene baja utilidad ante hallazgos inespecíficos y que conviene pedir pruebas dirigidas al agente sospechado.</p>
+    </div>
+  </div>
+</section>
+
+<section id="prevencion">
+  <div class="wrap">
+    <h2>Prevención</h2>
+    <div class="card">
+      <ul class="prev">
+        <li><span aria-hidden="true">🩺</span>Control prenatal y pruebas serológicas</li>
+        <li><span aria-hidden="true">💉</span>Vacunación contra la rubéola antes del embarazo (no se aplica durante la gestación)</li>
+        <li><span aria-hidden="true">🧼</span>Lavado de manos</li>
+        <li><span aria-hidden="true">🍖</span>Cocinar bien las carnes</li>
+        <li><span aria-hidden="true">🍎</span>Lavar frutas y verduras</li>
+        <li><span aria-hidden="true">😷</span>Evitar el contacto con personas con infecciones activas</li>
+        <li><span aria-hidden="true">🐈</span>Evitar el contacto con heces de gato</li>
+        <li><span aria-hidden="true">🛡️</span>Practicar sexo seguro</li>
+      </ul>
+    </div>
+    <p class="cta">La prevención comienza antes del embarazo: acude a tus controles prenatales.</p>
+  </div>
+</section>
+
+<section id="equipo">
+  <div class="wrap">
+    <h2>Equipo</h2>
+    <p class="lead">Estudiantes de la UPDS · Facultad de Ciencias de la Salud Humana · Santa Cruz, Bolivia.</p>
+    <ul class="team">
+      <li>Gomes Santos João Breno</li>
+      <li>Pereira Campos Itana</li>
+      <li>Zamira del Carmen Romero Valdez</li>
+      <li>Vargas Berbetty Adriana Daira</li>
+      <li>Damaris Nadia Orias Quispe</li>
+      <li>Carol Alexandra Morales Mamani</li>
+      <li>Danna Leonor Tomicha Masai</li>
+      <li>Gabriel Lopes Fernandes Piza</li>
+      <li>Jade Dorado Champi</li>
+    </ul>
+    <div class="tutor"><span>Docente tutor</span><strong>Dra. Michel Cuellar Jimenez</strong></div>
+  </div>
+</section>
+
+<section id="referencias">
+  <div class="wrap">
+    <h2>Referencias</h2>
+    <p class="lead">Basadas en la revisión de la literatura «Infección materna y síndrome de TORCH».</p>
+    <div class="card">
+      <ol class="refs">
+        <li>Megli CJ, Coyne CB. Infections at the maternal–fetal interface: an overview of pathogenesis and defence. Nat Rev Microbiol. 2022;20(2):67-82. <a href="https://doi.org/10.1038/s41579-021-00610-y">doi:10.1038/s41579-021-00610-y</a></li>
+        <li>Lynn MK, Rodriguez Aquino MS, Self SCW, Kanyangarara M, Campbell BA, Nolan MS. TORCH congenital syndrome infections in Central America's Northern Triangle. Microorganisms. 2023;11(2):257. <a href="https://doi.org/10.3390/microorganisms11020257">doi:10.3390/microorganisms11020257</a></li>
+        <li>Alippe Y, Hatterschide J, Coyne CB, Diamond MS. Innate immune responses to pathogens at the maternal–fetal interface. Nat Rev Immunol. 2025;25(12):869-84. <a href="https://doi.org/10.1038/s41577-025-01191-0">doi:10.1038/s41577-025-01191-0</a></li>
+        <li>Sadler TW. Langman Embriología médica. 15.ª ed. Wolters Kluwer.</li>
+        <li>Bollani L, Auriti C, Achille C, Garofoli F, De Rose DU, Meroni V, et al. Congenital toxoplasmosis: the state of the art. Front Pediatr. 2022;10:894573. <a href="https://doi.org/10.3389/fped.2022.894573">doi:10.3389/fped.2022.894573</a></li>
+        <li>Franco PS, Scussel ACMO, Silva RJ, Mineo JR, Ferro EAV, Gomes AO. Systematic review and meta-analysis of congenital toxoplasmosis diagnosis: advances and challenges. J Trop Med. 2024;2024:1514178. <a href="https://doi.org/10.1155/2024/1514178">doi:10.1155/2024/1514178</a></li>
+        <li>De Melo LC, Rugna MM, et al. Congenital rubella syndrome in the post-elimination era: why vigilance remains essential. J Clin Med. 2025;14(11):3986. <a href="https://www.mdpi.com/2077-0383/14/11/3986">mdpi.com/2077-0383/14/11/3986</a></li>
+        <li>Centers for Disease Control and Prevention. Chapter 15: Congenital rubella syndrome. En: Manual for the Surveillance of Vaccine-Preventable Diseases. <a href="https://www.cdc.gov/vaccines/pubs/surv-manual/chpt15-crs.html">cdc.gov</a></li>
+        <li>Lawrence SM, Goshia T, Sinha M, Fraley SI, Williams M. Decoding human cytomegalovirus for the development of innovative diagnostics to detect congenital infection. Pediatr Res. 2024;95:532-42. <a href="https://doi.org/10.1038/s41390-023-02957-9">doi:10.1038/s41390-023-02957-9</a></li>
+        <li>Leruez-Ville M, et al. Consensus recommendation for prenatal, neonatal and postnatal management of congenital cytomegalovirus. Lancet Reg Health Eur. 2024;40:100892. <a href="https://doi.org/10.1016/j.lanepe.2024.100892">doi:10.1016/j.lanepe.2024.100892</a></li>
+        <li>Moutsopoulou RA, Markou A, Lianou A, Leontari K, Iliodromiti Z, Boutsikou T, et al. Congenital cytomegalovirus infection: from silent threat to vaccine horizon. Vaccines. 2025;13(9):929. <a href="https://www.mdpi.com/2076-393X/13/9/929">mdpi.com/2076-393X/13/9/929</a></li>
+        <li>Samies N, James SH. Prevention and treatment of neonatal herpes simplex virus infection. Antiviral Res. 2020;176:104721. <a href="https://doi.org/10.1016/j.antiviral.2020.104721">doi:10.1016/j.antiviral.2020.104721</a></li>
+        <li>A systematic review of maternal TORCH serology as a screen for suspected fetal infection. Prenat Diagn. 2022;42(1):87-96. <a href="https://doi.org/10.1002/pd.6073">doi:10.1002/pd.6073</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    UPDS · Facultad de Ciencias de la Salud Humana
+    <small>Feria de Embriología · Santa Cruz, Bolivia. Contenido educativo; no reemplaza la consulta médica.</small>
+  </div>
+</footer>
 </body>
 </html>
